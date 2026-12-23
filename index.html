@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy – WorkT</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #16a34a;
+      --accent-soft: #f0fdf4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .updated {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: #1e293b;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: #15803d;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">WorkT – Tracker Ore Lavoro</span>
+    <h1>Informativa sulla Privacy</h1>
+    <p class="updated">Ultimo aggiornamento: 23 dicembre 2026</p>
+
+    <h2>Titolare del trattamento</h2>
+    <p>
+      WorkT è un'applicazione per la gestione personale di orari di lavoro e retribuzione.
+      Per qualsiasi richiesta relativa alla privacy è possibile scrivere a:
+      <a href="mailto:workt.info@gmail.com">workt.info@gmail.com</a>.
+    </p>
+
+    <h2>Dati trattati</h2>
+    <p>WorkT può memorizzare localmente sul dispositivo dell'utente:</p>
+    <ul>
+      <li>orari di lavoro, turni, viaggi e interventi;</li>
+      <li>reperibilità e promemoria;</li>
+      <li>ferie, permessi, assenze e informazioni contrattuali;</li>
+      <li>stipendi, dati estratti da buste paga importate, importi e calcoli;</li>
+      <li>preferenze, tema, notifiche e impostazioni di backup;</li>
+      <li>backup locali o nelle destinazioni scelte dall'utente.</li>
+    </ul>
+    <p>
+      I dati di lavoro e contrattuali restano memorizzati localmente nel database SQLite dell'app.
+      I backup sono creati e gestiti dall'utente oppure tramite le opzioni di backup automatico
+      configurate sul dispositivo.
+    </p>
+
+    <h2>Assistente AI avanzato (opzionale)</h2>
+    <p>
+      L'assistente AI avanzato è disattivato fino alla configurazione esplicita da parte dell'utente.
+      Se attivato, la domanda e i dati necessari alla risposta possono essere inviati direttamente
+      al provider AI selezionato utilizzando la chiave API dell'utente. Tali dati possono includere
+      inserimenti, contratto, paghe, ferie, allegati e altre informazioni pertinenti.
+      WorkT non opera come intermediario sui dati inviati al provider: si applicano le informative
+      e le politiche del provider scelto dall'utente.
+    </p>
+    <p>
+      Le chat restano salvate sul dispositivo. Gli allegati locali usati dall'assistente hanno una
+      copia temporanea con durata fino a 24 ore e possono essere rimossi dall'utente in qualsiasi momento.
+    </p>
+
+    <h2>Importazione buste paga</h2>
+    <p>Quando l'utente importa una busta paga in PDF:</p>
+    <ul>
+      <li>il documento viene inviato al provider AI avanzato selezionato esclusivamente per l'estrazione delle informazioni richieste;</li>
+      <li>l'app conserva soltanto i dati estratti nel profilo locale;</li>
+      <li>il PDF originale non viene salvato nel database di WorkT;</li>
+      <li>i dati possono essere rimossi cancellando il profilo, i dati o le chat dell'app.</li>
+    </ul>
+
+    <h2>Finalità del trattamento</h2>
+    <ul>
+      <li>registrare ore, viaggi e reperibilità;</li>
+      <li>calcolare retribuzione, straordinari e indennità;</li>
+      <li>stimare importi netti in base alle impostazioni dell'utente;</li>
+      <li>gestire ferie e permessi;</li>
+      <li>creare backup ed esportazioni locali;</li>
+      <li>inviare notifiche locali;</li>
+      <li>fornire risposte dell'assistente AI solo su richiesta dell'utente.</li>
+    </ul>
+
+    <h2>Acquisti in-app (Google Play)</h2>
+    <p>
+      L'eventuale acquisto della versione Premium avviene tramite il sistema di fatturazione di
+      Google Play. I dati di pagamento sono trattati esclusivamente da Google secondo le proprie
+      norme sulla privacy; WorkT non raccoglie né memorizza numeri di carta o credenziali di pagamento.
+    </p>
+
+    <h2>Conservazione e cancellazione</h2>
+    <p>
+      I dati principali sono conservati sul dispositivo finché l'app resta installata o finché
+      l'utente li elimina. L'utente può in qualsiasi momento:
+    </p>
+    <ul>
+      <li>eliminare singoli inserimenti;</li>
+      <li>eliminare chat e allegati;</li>
+      <li>cancellare il database dell'app;</li>
+      <li>eliminare backup locali;</li>
+      <li>disattivare l'assistente AI.</li>
+    </ul>
+
+    <h2>Condivisione dei dati</h2>
+    <p>WorkT non trasmette automaticamente i dati personali a server propri.</p>
+    <p>Eventuali trasmissioni avvengono soltanto quando:</p>
+    <ul>
+      <li>l'utente attiva e utilizza l'assistente AI avanzato verso il provider scelto;</li>
+      <li>l'utente effettua un acquisto in-app tramite Google Play;</li>
+      <li>l'utente sceglie un backup verso una destinazione esterna;</li>
+      <li>l'utente esporta o condivide manualmente dati o PDF.</li>
+    </ul>
+
+    <h2>Sicurezza</h2>
+    <p>
+      L'app utilizza l'archiviazione locale del sistema operativo e l'archivio sicuro del dispositivo
+      per le chiavi dell'assistente AI, quando disponibile. Nessun sistema può garantire una sicurezza
+      assoluta, ma i dati di lavoro non vengono caricati su server gestiti da WorkT.
+    </p>
+
+    <h2>Aggiornamenti OTA</h2>
+    <p>
+      WorkT può ricevere aggiornamenti JavaScript tramite Expo Updates sul canale ufficiale dell'app.
+      Gli aggiornamenti modificano il codice applicativo e non comportano la trasmissione dei dati
+      personali memorizzati sul dispositivo.
+    </p>
+
+    <h2>Diritti dell'utente</h2>
+    <p>
+      L'utente può esercitare i diritti di accesso, rettifica, cancellazione, limitazione, opposizione
+      e portabilità dei dati utilizzando le funzioni dell'app oppure contattando:
+      <a href="mailto:workt.info@gmail.com">workt.info@gmail.com</a>.
+    </p>
+
+    <footer>
+      © 2026 WorkT – Tutti i diritti riservati.
+    </footer>
+  </main>
+</body>
+</html>
